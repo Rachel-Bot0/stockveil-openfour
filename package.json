@@ -1,0 +1,25 @@
+{
+  "name": "stockveil-openfour",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "description": "StockVeil: Private Stock Meme Portfolios, BN254 Selective Disclosure, and Anti-Leakage OpenFour Modules for Four.meme on BNB Chain.",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "demo:cli": "hardhat run scripts/run-e2e-simulation.js",
+    "web:dev": "npm --prefix web run dev",
+    "web:build": "npm --prefix web run build",
+    "demo": "npm run test && npm run demo:cli"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "hardhat": "^2.22.0",
+    "solc": "0.8.24"
+  },
+  "dependencies": {
+    "@noble/curves": "^1.8.1",
+    "@openzeppelin/contracts": "4.9.6",
+    "@openzeppelin/contracts-upgradeable": "4.9.6"
+  }
+}
